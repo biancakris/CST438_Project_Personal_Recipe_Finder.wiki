@@ -18,7 +18,7 @@
 * **Github:** _https://github.com/biancakris_
 * **Slack:** _@Bianca Hernandez_
 
-**### Bianca Jaramillo**
+### **Bianca Jaramillo**
 * **Role:** _System Engineer_
 * **Email:** _bjaramillo@csumb.edu_
 * **Github:** _https://github.com/6378bianx_
