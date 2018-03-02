@@ -4,10 +4,13 @@
 > **Email:** _abmedina@csumb.edu_
 > **Github:** _https://github.com/abrahamleyva_
 > **Slack: **
-## ****Andre Ghanima, Test Manager
-Email: Aghanima@csumb.edu
-Github: https://github.com/AndreghanimaCSUMB
-Slack:  @Andre Ghanima
+
+## Andre Ghanima
+**Position:** _Test Manager_
+**Email:** _Aghanima@csumb.edu_
+**Github:** _https://github.com/AndreghanimaCSUMB_
+**Slack:**  _@Andre Ghanima_
+
 Bianca Hernandez, Product Owner
 Email: bihernandez@csumb.edu
 Github: https://github.com/biancakris
