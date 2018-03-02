@@ -6,19 +6,21 @@
 *  **Github:** _https://github.com/abrahamleyva_
 *  **Slack:** 
 
-
 ## Andre Ghanima
-**Position:** _Test Manager_
-**Email:** _Aghanima@csumb.edu_
-**Github:** _https://github.com/AndreghanimaCSUMB_
-**Slack:**  _@Andre Ghanima_
+* **Role:** _Test Manager_
+* **Email:** _Aghanima@csumb.edu_
+* **Github:** _https://github.com/AndreghanimaCSUMB_
+* **Slack:**  _@Andre Ghanima_
 
-Bianca Hernandez, Product Owner
-Email: bihernandez@csumb.edu
-Github: https://github.com/biancakris
-Slack: @Bianca Hernandez
-Bianca Jaramillo, System Engineer
-Email: bjaramillo@csumb.edu
-Github: https://github.com/6378bianx
-Slack: @Bianca Jaramillo
+## Bianca Hernandez
+* **Role:** _Product Owner_
+* **Email:** _bihernandez@csumb.edu_
+* **Github:** _https://github.com/biancakris_
+* **Slack:** _@Bianca Hernandez_
+
+Bianca Jaramillo
+* **Role:** _System Engineer_
+* **Email:** _bjaramillo@csumb.edu_
+* **Github:** _https://github.com/6378bianx_
+* **Slack:** _@Bianca Jaramillo_
 
