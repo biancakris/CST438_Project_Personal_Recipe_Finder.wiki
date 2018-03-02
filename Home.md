@@ -1,13 +1,12 @@
 # Personal Recipe Finder with Imaging Recognition
 ## Abraham Medina 
 
-> **Position:** _Chief Software Engineer_
-
-> **Email:** _abmedina@csumb.edu_
+> **Position:** _Chief Software Engineer_...
+> **Email:** _abmedina@csumb.edu_...
 
 > **Github:** _https://github.com/abrahamleyva_
 
-> **Slack: **
+> **Slack:** 
 
 
 ## Andre Ghanima
