@@ -2,6 +2,7 @@
 1. Access to Recipe API
 1. Firebase Authentication
 1. Image recognition API or Amazon recognition
+
 **Risks:**
 2. Hard API’s to manage
 2. To advanced technology
