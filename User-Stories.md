@@ -43,7 +43,8 @@
 **User Story #7) As a user, I want to be able to save information about my diet so that the only recipes presented to me are those that I can eat.**
 
 **Acceptance Criteria:**
-A user should see prompt that:
+
+**A user should see prompt that:**
 * Consist of drop downs that can me used to select diet types and food restrictions
 * The information provided should be saved and used for future reference when the user searches for recipes
 
@@ -54,9 +55,10 @@ A user should see prompt that:
 
 **Acceptance Criteria:**
 
-A user should:
+**A user should:**
 * Not have to worry about going into their inventory and manually reducing item amounts if they are being used in a recipe
 * Possibly be able to see what amounts items used in a recipe will be reduced to after cooking the recipe
+
 **Edge Cases:**
 * If the user does not actually commit to cooking a recipe, the projected final amounts of ingredients should not be saved
 
