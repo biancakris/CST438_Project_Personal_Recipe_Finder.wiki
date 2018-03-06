@@ -1,1 +1,1 @@
-Need to Add
+“What should I Cook? What do I have to cook?”. The two questions on everyone’s mind when needing to cook, whether your cooking for one or multiple people. Having the daunting task of looking through a pantry, fridge, or freezer to find something is time better spent elsewhere. Even worst, is getting an idea while looking just to find out that your missing an ingredient. This where in lies our solution to disappointing dinners. 
