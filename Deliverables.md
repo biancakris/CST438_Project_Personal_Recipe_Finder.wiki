@@ -1,1 +1,1 @@
-Need to Add
+We am to deliver a meal planning app accessible by an android device. The app will provide login that will enable users to save meal preferences, the ingredients they have at their disposal, and their favorite recipes. The app will also provide the user with the ability to add ingredients to their current inventory by taking a photo of a receipt or an ingredient itself. Lastly, the app will allow searching for new recipes based on different filters such as meal type (breakfast, lunch, dinner).
