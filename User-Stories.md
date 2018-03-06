@@ -19,7 +19,7 @@
 * The user has the option to add items to the list
 * The user can delete items on the list using the delete button
 
-**User Story #4) As a user, I should be able to take photos of my receipt, so that it will add to the list of ingredients. **
+**User Story #4) As a user, I should be able to take photos of my receipt, so that it will add to the list of ingredients.**
 * The add ingredients button is always visible from the launch of the app  
 * Which I click the Add Ingredients button the app is directed to a sub page 
 * The app will then have access the camera 
@@ -39,16 +39,19 @@
 * 3
 * 4
 * 5
+
 **User Story #7) As a user, I want to be able to save information about my diet so that the only recipes presented to me are those that I can eat.**
 
 **Acceptance Criteria:**
 A user should see prompt that:
 * Consist of drop downs that can me used to select diet types and food restrictions
 * The information provided should be saved and used for future reference when the user searches for recipes
+
 **Edge Cases:**
 * If the user attempts to select conflicting options like being a meat eater and a vegetarian an error message should prompt the user 
 
 **User Story #8) As a user, I want ingredients in my inventory to be reduced appropriately to what I use in a recipe I cook.**
+
 **Acceptance Criteria:**
 
 A user should:
@@ -64,6 +67,7 @@ A user should:
 A user should be able to select an item in their inventory and:
 * Reduce the item quantity to a certain measurement
 * Completely remove the item from the inventory
+
 **Edge Cases:**
 * If the user tries to reduce and item more than what is available an error message should be prompted
 
@@ -74,5 +78,6 @@ A user should be able to select an item in their inventory and:
 **A user should be able to search:**
 * For recipes with their diet restrictions included by default
 * And see “Diet Restrictions” as a toggleable option included in the various other search filters
+
 **Edge Cases:**
 * If the user has some kind of allergy to an ingredient present in a recipe they decided to not filter with their diet preferences they should still be warned of the ingredient
