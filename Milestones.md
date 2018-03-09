@@ -1,8 +1,8 @@
 **March 16th**
 
-1. UI & Database
-1. User Authentication(emails)
-1. Saving User Info(profile)
+* 1. UI & Database
+* 1. User Authentication(emails)
+* 1. Saving User Info(profile)
 
 **March 30th**
 
