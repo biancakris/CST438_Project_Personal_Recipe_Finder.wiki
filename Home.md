@@ -4,7 +4,7 @@
 *  **Role:** _Chief Software Engineer_
 *  **Email:** _abmedina@csumb.edu_
 *  **Github:** _https://github.com/abrahamleyva_
-*  **Slack:** 
+*  **Slack:** _@Abraham Medina_
 
 ###  **Andre Ghanima**
 * **Role:** _Test Manager_
